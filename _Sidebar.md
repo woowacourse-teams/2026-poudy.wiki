@@ -22,7 +22,7 @@
 [[보관 문서]] <br>
 
 <details open>
-<summary>🎨 프론트엔드</summary>
+<summary><strong>🎨 프론트엔드</strong></summary>
 
 [[프론트엔드 아키텍처]] <br>
 [[상태 관리와 데이터 흐름]] <br>
@@ -40,7 +40,7 @@
 </details>
 
 <details open>
-<summary>⚙️ 백엔드</summary>
+<summary><strong>⚙️ 백엔드</strong></summary>
 
 [[백엔드 아키텍처]] <br>
 [[API와 데이터 모델]] <br>
